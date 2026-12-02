@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 128" role="img" aria-label="Odelia">
+  <defs>
+    <!-- shadow falling from the top-left corner -->
+    <linearGradient id="od-sky" gradientUnits="userSpaceOnUse" x1="24" y1="13.5" x2="40" y2="22.5">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="0.35" stop-color="#050505"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <!-- light across the curved form -->
+    <linearGradient id="od-form" gradientUnits="userSpaceOnUse" x1="19" y1="54" x2="63" y2="74">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="0.14" stop-color="#2a2a2a"/>
+      <stop offset="0.36" stop-color="#ececec"/>
+      <stop offset="0.55" stop-color="#6e6e6e"/>
+      <stop offset="0.78" stop-color="#121212"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <linearGradient id="od-dot" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#5a5a5a"/>
+      <stop offset="0.45" stop-color="#000"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="100" height="128" fill="url(#od-sky)"/>
+
+  <!-- the curved form -->
+  <path fill="url(#od-form)" d="
+    M78 9
+    C89 9 95 22 94 38
+    C93 54 91 66 88 76
+    C76 72 62 76 52 88
+    C44 98 42 110 44 120
+    C36 123 26 120 22 110
+    C17 96 18 72 28 56
+    C36 42 46 36 54 30
+    C62 24 70 9 78 9 Z"/>
+
+  <!-- the small stone -->
+  <ellipse cx="70" cy="106" rx="6.5" ry="16" transform="rotate(32 70 106)" fill="url(#od-dot)"/>
+
+  <rect x="0.75" y="0.75" width="98.5" height="126.5" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</svg>
